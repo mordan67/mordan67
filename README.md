@@ -1,0 +1,27 @@
+# Mordan
+
+**Build · Test · Refine**
+
+AI-assisted digital projects and practical workflows.
+
+Создаю и проверяю цифровые проекты: веб-приложения, игровые инструменты и 2D-анимацию. Важны понятная реализация, воспроизводимые проверки и честная демонстрация результата.
+
+## Selected projects / Проекты
+
+| Project | Focus | Evidence |
+| --- | --- | --- |
+| [Профиль+](https://github.com/mordan67/profile-plus-portfolio) | Math practice web app · Next.js / React / TypeScript | 19 demo exercises; local student/tutor workflows; successful build |
+| [Rust Plugin Workshop](https://github.com/mordan67/rust-plugin-workshop) | Oxide/uMod development and release QA | Offline evidence gate; 7 passing unit tests |
+| [MotionCraft 2D](https://github.com/mordan67/motioncraft-2d) | Grounded character animation, timing and continuity | Production checklist and original worked planning example |
+
+## Approach / Подход
+
+- **Practical:** define an outcome and build a focused solution.
+- **Evidence-based:** separate verified checks from assumptions.
+- **Reproducible:** document workflows, constraints and next steps.
+
+`Web development` · `Rust / Oxide` · `2D motion` · `Quality assurance`
+
+---
+
+Portfolio projects are independent demos and learning tools. No production credentials or personal records are included.
