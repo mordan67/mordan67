@@ -6,6 +6,16 @@ AI-assisted digital projects and practical workflows.
 
 Создаю и проверяю цифровые проекты: веб-приложения, игровые инструменты и 2D-анимацию. Важны понятная реализация, воспроизводимые проверки и честная демонстрация результата.
 
+## Featured project · SkillShelf
+
+**320 skills · 20 authors · 9 AI assistants**
+
+Двуязычный каталог AI-навыков: интеллектуальный поиск, фильтры по задачам и авторам, интерактивные примеры, команды установки и сравнение. Бесплатно, без регистрации.
+
+Independent bilingual AI skill directory with smart search, author filters, examples, install instructions and side-by-side comparison.
+
+**[Открыть сайт / Live website](https://skillshelf.tuqo.app/)** · [GitHub repository](https://github.com/mordan67/skillshelf)
+
 ## Selected projects / Проекты
 
 | Project | Focus | Evidence |
