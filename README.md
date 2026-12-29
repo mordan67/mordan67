@@ -23,6 +23,7 @@ Independent bilingual AI skill directory with smart search, author filters, exam
 | [Профиль+](https://github.com/mordan67/profile-plus-portfolio) | Math practice web app · Next.js / React / TypeScript | 19 demo exercises; local student/tutor workflows; successful build |
 | [Rust Plugin Workshop](https://github.com/mordan67/rust-plugin-workshop) | Oxide/uMod development and release QA | Offline evidence gate; 7 passing unit tests |
 | [MotionCraft 2D](https://github.com/mordan67/motioncraft-2d) | Grounded character animation, timing and continuity | Production checklist and original worked planning example |
+| [Proofolio](https://github.com/mordan67/proofolio) | Codex skill and offline Python CLI for evidence-based GitHub portfolios | [Generated SVG & source-linked case study](https://github.com/mordan67/proofolio/blob/main/examples/en/showcase.md); [16 local tests](https://github.com/mordan67/proofolio/blob/main/tests/test_proofolio.py) |
 
 ## Approach / Подход
 
